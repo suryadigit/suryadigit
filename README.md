@@ -1,5 +1,5 @@
 # Suryadi Simanungkalit
-### Mobile & Web Developer • Building Scalable Applications
+### Mobile & Web Developer • Buildings Scalable Applications
 
 I am a software engineer focused on performance, scalable infrastructure, and clean architecture. I specialize in building production-ready mobile and web applications, handling everything from frontend interfaces to backend integrations.
 
